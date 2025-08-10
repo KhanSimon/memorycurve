@@ -1,0 +1,491 @@
+{
+  "hero": {
+    "mainSlogan": {
+      "turn": "Turn",
+      "learning": "learning",
+      "into": "into",
+      "visible": "visible",
+      "progress": "progress"
+    },
+    "subSlogans": {
+      "visualize": {
+        "title": "Visualize your memory",
+        "description": "See how your knowledge retention evolves over time"
+      },
+      "learnSmarter": {
+        "title": "Learn smarter, not harder",
+        "description": "Study at the perfect moment for maximum retention"
+      },
+      "neverForget": {
+        "title": "Never forget again",
+        "description": "Turn short-term information into permanent knowledge"
+      }
+    },
+    "description": "Schedule your reviews at the optimal time based on scientific algorithms. Retain knowledge forever with less effort.",
+    "buttons": {
+      "startFree": "Start for free",
+      "learnMore": "Learn more"
+    }
+  },
+  "header": {
+    "navigation": {
+      "pricing": "Pricing",
+      "scientific": "Scientific Background",
+      "faq": "FAQ"
+    },
+    "auth": {
+      "login": "Login"
+    },
+    "logo": {
+      "alt": "Memory Curve Logo"
+    }
+  },
+  "comparison": {
+    "title": "Why use Memory Curve?",
+    "without": {
+      "title": "Without Memory Curve",
+      "points": {
+        "inefficient": "Inefficient and time-consuming reviews",
+        "forgetting": "Rapid forgetting of information",
+        "frustrating": "Frustrating learning experience",
+        "motivation": "Decreasing motivation",
+        "procrastination": "Procrastination"
+      }
+    },
+    "with": {
+      "title": "With Memory Curve",
+      "points": {
+        "scientific": "Scientifically planned reviews",
+        "longTerm": "Long-term memorization",
+        "optimized": "Optimized study time",
+        "progress": "Measurable progress",
+        "motivation": "Sustained motivation"
+      }
+    }
+  },
+  "scientific": {
+    "title": "Scientific Background",
+    "ebbinghaus": {
+      "title": "Ebbinghaus' Forgetting Curve",
+      "description": "In the 19th century, psychologist Hermann Ebbinghaus discovered that our memory follows a predictable curve: we forget information rapidly after initial learning, then the rate of forgetting slows over time."
+    },
+    "spacedRepetition": {
+      "title": "Spaced Repetition",
+      "description": "Scientific research has shown that reviewing information just before it's forgotten strengthens its memorization exponentially. This is the principle of spaced repetition, which has been validated by research such as the study"
+    },
+    "algorithm": {
+      "title": "Our Algorithm",
+      "description": "Memory Curve uses a sophisticated algorithm that calculates the optimal moments for your reviews based on your personal learning curve, maximizing long-term retention while minimizing study time."
+    },
+    "image": {
+      "alt": "Ebbinghaus' Forgetting Curve and Spaced Repetition",
+      "caption": "This graph shows how memory retention declines over time after first learning something, and how spaced repetition can significantly boost retention and slow forgetting"
+    }
+  },
+  "notifications": {
+    "title": "Smart Notifications",
+    "description": "Memory Curve reminds you to revise at the ideal moment with a personalized and adaptive notification system.",
+    "features": {
+      "channels": "Notifications via email, browser or mobile app",
+      "adaptive": "Reminders adapted to your personal learning curve",
+      "scheduling": "Smart scheduling based on your study habits",
+      "adjustments": "Automatic adjustments based on your performance"
+    },
+    "conclusion": "Never miss an important review session for your long-term memory again!",
+    "image": {
+      "alt": "Smart Notification System",
+      "caption": "Notifications are optimized for your learning style and timing preferences"
+    }
+  },
+  "googleCalendar": {
+    "title": "Google Calendar Synchronization",
+    "description": "Perfectly integrate your review sessions into your daily schedule. Memory Curve synchronizes with Google Calendar to help you:",
+    "features": {
+      "reminders": "Receive automatic reminders for your review sessions",
+      "visualization": "Easily visualize your review schedule in your regular calendar",
+      "availability": "Manage your availability and adapt your review plan",
+      "access": "Access your review schedule on all your devices"
+    },
+    "conclusion": "No more juggling between multiple applications to manage your study time!",
+    "image": {
+      "logo": {
+        "alt": "Google Calendar Logo"
+      },
+      "screenshot": {
+        "alt": "Google Calendar Integration",
+        "caption": "Your review sessions appear directly in your Google Calendar with smart alerts"
+      }
+    }
+  },
+  "demo": {
+    "title": "Memory Curve in 2 minutes"
+  },
+  "pricing": {
+    "title": "Pricing",
+    "intro": "Two options tailored to your needs to optimize your learning",
+    "free": {
+      "title": "Free",
+      "price": "€0",
+      "period": "forever",
+      "features": {
+        "subjects": "Up to 3 review subjects",
+        "algorithm": "Spaced repetition algorithm",
+        "customization": "Basic algorithm customization",
+        "tracking": "Basic progress tracking"
+      },
+      "cta": "Start for free"
+    },
+    "premium": {
+      "tag": "Popular",
+      "title": "Premium",
+      "price": "€5.00",
+      "period": "per month",
+      "features": {
+        "subjects": "Unlimited review subjects",
+        "algorithm": "Customizable advanced algorithm",
+        "statistics": "Detailed progress statistics",
+        "calendar": "Google Calendar integration",
+        "notifications": "Email notifications",
+        "support": "Priority support"
+      },
+      "cta": "Try Premium"
+    }
+  },
+  "faq": {
+    "title": "Frequently Asked Questions",
+    "items": {
+      "howItWorks": {
+        "question": "How does Memory Curve work?",
+        "answer": "Memory Curve uses the spaced repetition algorithm based on Ebbinghaus' forgetting curve. The application automatically calculates the optimal times to review your information, just before you start to forget it."
+      },
+      "difference": {
+        "question": "What's the difference between the free and premium versions?",
+        "answer": "The free version allows you to manage up to 3 review subjects with basic features. The premium version offers unlimited subjects, detailed statistics, Google Calendar integration, and a customizable algorithm."
+      },
+      "cancellation": {
+        "question": "Can I cancel my premium subscription at any time?",
+        "answer": "Yes, you can cancel your subscription at any time. You will continue to benefit from premium features until the end of your current billing period."
+      },
+      "mobile": {
+        "question": "Does Memory Curve work on mobile?",
+        "answer": "Yes, Memory Curve is accessible from any web browser, on computer or mobile. A native app for iOS and Android is also in development."
+      },
+      "security": {
+        "question": "Is my data secure?",
+        "answer": "We take the protection of your data very seriously. All data is encrypted and we never share your information with third parties without your explicit consent."
+      }
+    }
+  },
+  "footer": {
+    "slogan": "Optimize your learning",
+    "sections": {
+      "quickLinks": {
+        "title": "Quick Links",
+        "links": {
+          "pricing": "Pricing",
+          "scientific": "Scientific Background",
+          "faq": "FAQ"
+        }
+      },
+      "account": {
+        "title": "Account",
+        "links": {
+          "login": "Log in",
+          "signup": "Sign up"
+        }
+      },
+      "legal": {
+        "title": "Memory Curve",
+        "links": {
+          "terms": "Terms and Conditions",
+          "privacy": "Privacy Policy"
+        }
+      },
+      "creator": {
+        "title": "App Creator",
+        "links": {
+          "github": "Simon Khan"
+        }
+      },
+      "contact": {
+        "title": "Contact Us",
+        "links": {
+          "email": "Email",
+          "support": "Support"
+        }
+      }
+    },
+    "copyright": "© {{year}} Memory Curve. All rights reserved."
+  },
+  "login": {
+    "title": "Login",
+    "backButton": "← Back",
+    "form": {
+      "email": {
+        "label": "Email:"
+      },
+      "password": {
+        "label": "Password:"
+      },
+      "submit": "Continue"
+    },
+    "divider": "or",
+    "google": {
+      "button": "Continue with Google",
+      "logo": {
+        "alt": "Google logo"
+      }
+    },
+    "register": {
+      "text": "Don't have an account?",
+      "link": "Register here"
+    },
+    "errors": {
+      "generic": "An error occurred. Please try again.",
+      "googleAuth": "Error getting Google authentication URL"
+    }
+  },
+  "register": {
+    "title": "Register",
+    "backButton": "← Back",
+    "premiumNotice": "You're signing up for Premium access.",
+    "form": {
+      "email": {
+        "label": "Email:"
+      },
+      "password": {
+        "label": "Password:",
+        "error": "Password must contain at least 8 characters"
+      },
+      "submit": "Continue"
+    },
+    "divider": "or",
+    "google": {
+      "button": "Continue with Google",
+      "logo": {
+        "alt": "Google logo"
+      }
+    },
+    "login": {
+      "text": "Already have an account?",
+      "link": "Login here"
+    },
+    "errors": {
+      "generic": "An error occurred. Please try again.",
+      "googleAuth": "Error getting Google authentication URL",
+      "userId": "Error retrieving user ID. Please try logging in.",
+      "stripeCheckout": "Failed to create checkout session"
+    }
+  },
+  "main": {
+    "title": "Memory Curve App",
+    "logout": "← Log out",
+    "existingCurve": {
+      "title": "Consult an existing Memory Curve:",
+      "select": {
+        "placeholder": "Select your review"
+      },
+      "button": "Consult"
+    },
+    "newCurve": {
+      "title": "Or add a New Memory Curve",
+      "tabs": {
+        "simple": "Simple Configuration",
+        "advanced": "Advanced Configuration"
+      }
+    },
+    "errors": {
+      "login": "Please log in first.",
+      "selectRevision": "Please select a review name.",
+      "noRevisions": "No reviews found.",
+      "fetchError": "Error fetching data:"
+    },
+    "calendar": {
+      "errors": {
+        "token": "An error occurred during Google Calendar authorization. Please try again.",
+        "userNotFound": "User not found. Please log in again.",
+        "sessionExpired": "Session expired. Please try again.",
+        "unexpected": "An unexpected error occurred. Please try again later."
+      },
+      "success": "Google Calendar authorization successful! Your reviews will now be synchronized with your calendar."
+    }
+  },
+  "advancedConfig": {
+    "title": "Advanced Configuration",
+    "form": {
+      "name": {
+        "label": "Review Name:"
+      },
+      "retention": {
+        "label": "What is the minimum retention level you want to maintain?",
+        "tooltip": "The K factor determines the progression speed of the memorization curve."
+      },
+      "difficulty": {
+        "label": "How difficult is the content to memorize for you?",
+        "tooltip": "The difficulty level influences both C2 (curve adjustment factor) and C1 (delay before first review).",
+        "options": {
+          "minimal": "minimal",
+          "low": "low",
+          "moderate": "moderate",
+          "high": "high",
+          "intensive": "intensive"
+        }
+      },
+      "calendar": {
+        "label": "Synchronize with Google Calendar"
+      }
+    },
+    "buttons": {
+      "add": "Add",
+      "adding": "Adding..."
+    },
+    "messages": {
+      "success": "Advanced memory curve added successfully!",
+      "calendarNeeded": "Memory curve added successfully, but Google Calendar authorization is required.",
+      "calendarError": {
+        "auth": "Failed to initiate Google Calendar authorization. Please try again later.",
+        "general": "An error occurred during Google Calendar authorization. Please try again later."
+      },
+      "errors": {
+        "login": "Please log in first.",
+        "name": "Please provide a review name.",
+        "validation": "Validation error:",
+        "googleConnect": "Error connecting to Google.",
+        "invalidResponse": "Server returned an invalid response. Please try again.",
+        "general": "Failed to add advanced memory curve"
+      }
+    }
+  },
+  "simpleConfig": {
+    "title": "Simple Configuration",
+    "form": {
+      "name": {
+        "label": "Review Name:",
+        "placeholder": "Enter review name"
+      },
+      "difficulty": {
+        "label": "Difficulty:",
+        "options": {
+          "easy": "Easy",
+          "hard": "Hard"
+        }
+      }
+    },
+    "buttons": {
+      "add": "Add",
+      "adding": "Adding..."
+    },
+    "messages": {
+      "success": "Memory curve added successfully!",
+      "errors": {
+        "login": "Please log in first.",
+        "general": "An error occurred. Please try again."
+      }
+    }
+  },
+  "premiumHandler": {
+    "modal": {
+      "defaultMessage": "Advanced configuration is available for premium users only.",
+      "buttons": {
+        "upgrade": "Subscribe to Premium",
+        "processing": "Processing...",
+        "cancel": "Cancel"
+      }
+    },
+    "messages": {
+      "errors": {
+        "login": "Please log in first."
+      }
+    }
+  },
+  "curve": {
+    "loading": "Loading data...",
+    "error": "Error: {{message}}",
+    "navigation": {
+      "backToMenu": "← Back to menu"
+    },
+    "graph": {
+      "range": "Range: {{from}} → {{to}}",
+      "timer": {
+        "calculating": "Calculating next review time...",
+        "shouldRevise": "You should revise now!",
+        "nextRevision": "Next review in {{days}} days, {{hours}} hours, {{minutes}} minutes"
+      },
+      "scroll": {
+        "help": {
+          "expansion": "Scroll horizontally on the graph to expand the visible data range",
+          "window": "Scroll horizontally on the graph to navigate through the sliding window"
+        }
+      },
+      "tooltip": {
+        "time": "Time: {{time}}",
+        "retention": "Retention: {{value}}%"
+      },
+      "legend": {
+        "future": "Future Review {{number}}",
+        "revision": "Review {{number}}"
+      }
+    },
+    "config": {
+      "title": "Configuration",
+      "timePoint": {
+        "title": "Add Review Time",
+        "instant": {
+          "button": "Add Instant Review",
+          "processing": "Processing..."
+        },
+        "planned": {
+          "divider": "Or add a past or future review:",
+          "button": "Add"
+        }
+      },
+      "notifications": {
+        "title": "Notifications",
+        "status": {
+          "enabled": "Enabled",
+          "disabled": "Disabled"
+        }
+      },
+      "scroll": {
+        "title": "Scroll Type",
+        "options": {
+          "expansion": "Expansion",
+          "window": "Sliding Window"
+        }
+      },
+      "delete": {
+        "title": "Delete Options",
+        "lastRevision": {
+          "button": "Delete Last Review",
+          "confirm": "Are you sure you want to delete the last review?"
+        },
+        "curve": {
+          "button": "Delete Curve",
+          "confirm": "Are you sure you want to delete the curve \"{{name}}\"?"
+        }
+      }
+    },
+    "messages": {
+      "errors": {
+        "login": "Please log in first.",
+        "missingRevision": "Please select a review.",
+        "missingDate": "Please select a valid date and time.",
+        "identifyCurve": "Unable to identify the curve.",
+        "general": "An error occurred. Please try again.",
+        "missingParam": "Missing parameter: review name"
+      },
+      "success": {
+        "timePoint": "Current time point added successfully!",
+        "plannedPoint": "Time point added successfully!",
+        "lastRevision": "Last review deleted successfully.",
+        "curve": "Curve deleted successfully."
+      },
+      "failures": {
+        "timePoint": "Failed to add time point.",
+        "notifications": "Failed to update notification settings.",
+        "lastRevision": "Failed to delete the last review.",
+        "curve": "Failed to delete the curve."
+      }
+    }
+  }
+} 

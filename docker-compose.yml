@@ -1,0 +1,28 @@
+version: '3.8'
+
+services:
+  app:
+    build:
+      context: .
+      args:
+        - REACT_APP_BACKEND_URL=${BACKEND_URL}
+        - REACT_APP_FRONTEND_URL=${FRONTEND_URL}
+    ports:
+      - "8000:8000"
+    volumes:
+      - sqlite_data:/app/data
+    environment:
+      - DATABASE_URL=sqlite:///data/memory_curve.db
+      - GOOGLE_CLIENT_ID=${GOOGLE_CLIENT_ID}
+      - GOOGLE_CLIENT_SECRET=${GOOGLE_CLIENT_SECRET}
+      - STRIPE_API_KEY=${STRIPE_API_KEY}
+      - STRIPE_WEBHOOK_SECRET=${STRIPE_WEBHOOK_SECRET}
+      - BREVO_API_KEY=${BREVO_API_KEY}
+      - BREVO_MAIL_FROM=${BREVO_MAIL_FROM}
+      - BREVO_NAME=${BREVO_NAME}
+      - BACKEND_URL=${BACKEND_URL}
+      - FRONTEND_URL=${FRONTEND_URL}
+    restart: unless-stopped
+
+volumes:
+  sqlite_data: 

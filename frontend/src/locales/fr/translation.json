@@ -1,0 +1,491 @@
+{
+  "hero": {
+    "mainSlogan": {
+      "turn": "Transformez votre",
+      "learning": "apprentissage",
+      "into": "en",
+      "visible": "visible",
+      "progress": "progrès"
+    },
+    "subSlogans": {
+      "visualize": {
+        "title": "Visualisez votre mémoire",
+        "description": "Observez la progression de votre mémoire en temps réel"
+      },
+      "learnSmarter": {
+        "title": "Apprenez plus intelligemment",
+        "description": "Étudiez au moment optimal pour une rétention maximale"
+      },
+      "neverForget": {
+        "title": "N'oubliez plus jamais",
+        "description": "Transformez les informations temporaires en connaissances permanentes"
+      }
+    },
+    "description": "Moins d'efforts, plus de mémoire. Grâce à des algos validés par la recherche scientifique.",
+    "buttons": {
+      "startFree": "Commencer gratuitement",
+      "learnMore": "En savoir plus"
+    }
+  },
+  "header": {
+    "navigation": {
+      "pricing": "Tarifs",
+      "scientific": "Fondement Scientifique",
+      "faq": "FAQ"
+    },
+    "auth": {
+      "login": "Connexion"
+    },
+    "logo": {
+      "alt": "Logo Memory Curve"
+    }
+  },
+  "comparison": {
+    "title": "Pourquoi utiliser Memory Curve ?",
+    "without": {
+      "title": "Sans Memory Curve",
+      "points": {
+        "inefficient": "Révisions inefficaces et chronophages",
+        "forgetting": "Oubli rapide des informations",
+        "frustrating": "Expérience d'apprentissage frustrante",
+        "motivation": "Baisse de motivation",
+        "procrastination": "Procrastination"
+      }
+    },
+    "with": {
+      "title": "Avec Memory Curve",
+      "points": {
+        "scientific": "Révisions planifiées intelligemments",
+        "longTerm": "Mémorisation à long terme",
+        "optimized": "Temps d'étude optimisé",
+        "progress": "Progrès mesurables",
+        "motivation": "Motivation soutenue"
+      }
+    }
+  },
+  "scientific": {
+    "title": "Fondement Scientifique",
+    "ebbinghaus": {
+      "title": "La Courbe d'Oubli d'Ebbinghaus",
+      "description": "Au 19ème siècle, le psychologue Hermann Ebbinghaus a découvert que notre mémoire suit une courbe prévisible : nous oublions rapidement les informations après l'apprentissage initial, puis le taux d'oubli ralentit avec le temps."
+    },
+    "spacedRepetition": {
+      "title": "La Répétition Espacée",
+      "description": "La recherche scientifique a démontré que la révision des informations juste avant qu'elles ne soient oubliées renforce leur mémorisation de façon exponentielle. C'est le principe de la répétition espacée, qui a été validé par des études comme"
+    },
+    "algorithm": {
+      "title": "Notre Algorithme",
+      "description": "Memory Curve utilise un algorithme sophistiqué qui calcule les moments optimaux pour vos révisions en fonction de votre courbe d'apprentissage personnelle, maximisant la rétention à long terme tout en minimisant le temps d'étude."
+    },
+    "image": {
+      "alt": "Courbe d'Oubli d'Ebbinghaus et Répétition Espacée",
+      "caption": "Ce graphique montre comment la rétention mémorielle diminue avec le temps après le premier apprentissage, et comment la répétition espacée peut significativement améliorer la rétention et ralentir l'oubli"
+    }
+  },
+  "notifications": {
+    "title": "Notifications Intelligentes",
+    "description": "Memory Curve vous rappelle de réviser au moment idéal grâce à un système de notifications personnalisé et adaptatif.",
+    "features": {
+      "channels": "Notifications par email, navigateur ou application mobile",
+      "adaptive": "Rappels adaptés à votre courbe d'apprentissage personnelle",
+      "scheduling": "Planification intelligente basée sur vos habitudes d'étude",
+      "adjustments": "Ajustements automatiques selon vos performances"
+    },
+    "conclusion": "Ne manquez plus jamais une session de révision importante pour votre mémoire à long terme !",
+    "image": {
+      "alt": "Système de Notifications Intelligent",
+      "caption": "Les notifications sont optimisées pour votre style d'apprentissage et vos préférences horaires"
+    }
+  },
+  "googleCalendar": {
+    "title": "Synchronisation Google Calendar",
+    "description": "Intégrez parfaitement vos sessions de révision dans votre emploi du temps quotidien. Memory Curve se synchronise avec Google Calendar pour vous aider à :",
+    "features": {
+      "reminders": "Recevoir des rappels automatiques pour vos sessions de révision",
+      "visualization": "Visualiser facilement votre planning de révision dans votre calendrier habituel",
+      "availability": "Gérer votre disponibilité et adapter votre plan de révision",
+      "access": "Accéder à votre planning de révision sur tous vos appareils"
+    },
+    "conclusion": "Fini de jongler entre plusieurs applications pour gérer votre temps d'étude !",
+    "image": {
+      "logo": {
+        "alt": "Logo Google Calendar"
+      },
+      "screenshot": {
+        "alt": "Intégration Google Calendar",
+        "caption": "Vos sessions de révision apparaissent directement dans votre Google Calendar avec des alertes intelligentes"
+      }
+    }
+  },
+  "demo": {
+    "title": "Memory Curve en 2 minutes"
+  },
+  "pricing": {
+    "title": "Tarifs",
+    "intro": "Deux options adaptées à vos besoins pour optimiser votre apprentissage",
+    "free": {
+      "title": "Gratuit",
+      "price": "0€",
+      "period": "pour toujours",
+      "features": {
+        "subjects": "Jusqu'à 3 sujets de révision",
+        "algorithm": "Algorithme de répétition espacée",
+        "customization": "Personnalisation basique de l'algorithme",
+        "tracking": "Suivi des progrès basique"
+      },
+      "cta": "Commencer gratuitement"
+    },
+    "premium": {
+      "tag": "Populaire",
+      "title": "Premium",
+      "price": "5,00€",
+      "period": "par mois",
+      "features": {
+        "subjects": "Sujets de révision illimités",
+        "algorithm": "Algorithme avancé personnalisable",
+        "statistics": "Statistiques détaillées de progression",
+        "calendar": "Intégration Google Calendar",
+        "notifications": "Notifications par email",
+        "support": "Support prioritaire"
+      },
+      "cta": "Essayer Premium"
+    }
+  },
+  "faq": {
+    "title": "Questions Fréquentes",
+    "items": {
+      "howItWorks": {
+        "question": "Comment fonctionne Memory Curve ?",
+        "answer": "Memory Curve utilise l'algorithme de répétition espacée basé sur la courbe d'oubli d'Ebbinghaus. L'application calcule automatiquement les moments optimaux pour réviser vos informations, juste avant que vous ne commenciez à les oublier."
+      },
+      "difference": {
+        "question": "Quelle est la différence entre les versions gratuite et premium ?",
+        "answer": "La version gratuite vous permet de gérer jusqu'à 3 sujets de révision avec les fonctionnalités de base. La version premium offre des sujets illimités, des statistiques détaillées, l'intégration Google Calendar, les notifications et un algorithme personnalisable."
+      },
+      "cancellation": {
+        "question": "Puis-je annuler mon abonnement premium à tout moment ?",
+        "answer": "Oui, vous pouvez annuler votre abonnement à tout moment. Vous continuerez à bénéficier des fonctionnalités premium jusqu'à la fin de votre période de facturation en cours."
+      },
+      "mobile": {
+        "question": "Memory Curve fonctionne-t-il sur mobile ?",
+        "answer": "Oui, Memory Curve est accessible depuis n'importe quel navigateur web, sur ordinateur ou mobile. Une application native pour iOS et Android est également en développement."
+      },
+      "security": {
+        "question": "Mes données sont-elles sécurisées ?",
+        "answer": "Nous prenons très au sérieux la protection de vos données. Toutes les données sont cryptées et nous ne partageons jamais vos informations avec des tiers sans votre consentement explicite."
+      }
+    }
+  },
+  "footer": {
+    "slogan": "Optimisez votre apprentissage",
+    "sections": {
+      "quickLinks": {
+        "title": "Navigation",
+        "links": {
+          "pricing": "Tarifs",
+          "scientific": "Base Scientifique",
+          "faq": "FAQ"
+        }
+      },
+      "account": {
+        "title": "Compte",
+        "links": {
+          "login": "Connexion",
+          "signup": "Inscription"
+        }
+      },
+      "legal": {
+        "title": "Memory Curve",
+        "links": {
+          "terms": "Conditions Générales",
+          "privacy": "Politique de Confidentialité"
+        }
+      },
+      "creator": {
+        "title": "Créateur",
+        "links": {
+          "github": "Simon Khan"
+        }
+      },
+      "contact": {
+        "title": "Contactez-nous",
+        "links": {
+          "email": "Email",
+          "support": "Support"
+        }
+      }
+    },
+    "copyright": "© {{year}} Memory Curve. Tous droits réservés."
+  },
+  "login": {
+    "title": "Connexion",
+    "backButton": "← Retour",
+    "form": {
+      "email": {
+        "label": "Adresse email"
+      },
+      "password": {
+        "label": "Mot de passe"
+      },
+      "submit": "Continuer"
+    },
+    "divider": "ou",
+    "google": {
+      "button": "Continuer avec Google",
+      "logo": {
+        "alt": "Logo Google"
+      }
+    },
+    "register": {
+      "text": "Vous n'avez pas de compte ?",
+      "link": "Inscrivez-vous ici"
+    },
+    "errors": {
+      "generic": "Une erreur est survenue. Veuillez réessayer.",
+      "googleAuth": "Erreur lors de l'authentification Google"
+    }
+  },
+  "register": {
+    "title": "Inscription",
+    "backButton": "← Retour",
+    "premiumNotice": "Vous vous inscrivez pour un accès Premium.",
+    "form": {
+      "email": {
+        "label": "Email :"
+      },
+      "password": {
+        "label": "Mot de passe :",
+        "error": "Mot de passe trop court (min. 8 caractères)"
+      },
+      "submit": "Continuer"
+    },
+    "divider": "ou",
+    "google": {
+      "button": "Continuer avec Google",
+      "logo": {
+        "alt": "Logo Google"
+      }
+    },
+    "login": {
+      "text": "Vous avez déjà un compte ?",
+      "link": "Connectez-vous ici"
+    },
+    "errors": {
+      "generic": "Une erreur est survenue. Veuillez réessayer.",
+      "googleAuth": "Erreur lors de l'authentification Google",
+      "userId": "Erreur lors de la récupération de l'ID utilisateur. Veuillez vous connecter.",
+      "stripeCheckout": "Échec de la création de la session de paiement"
+    }
+  },
+  "main": {
+    "title": "Memory Curve App",
+    "logout": "← Déconnexion",
+    "existingCurve": {
+      "title": "Consulter une courbe de mémoire existante",
+      "select": {
+        "placeholder": "Sélectionnez votre révision"
+      },
+      "button": "Consulter"
+    },
+    "newCurve": {
+      "title": "Ou créer une nouvelle courbe de mémoire",
+      "tabs": {
+        "simple": "Configuration basique",
+        "advanced": "Configuration avancée"
+      }
+    },
+    "errors": {
+      "login": "Veuillez vous connecter d'abord.",
+      "selectRevision": "Veuillez sélectionner un nom de révision.",
+      "noRevisions": "Aucune révision trouvée.",
+      "fetchError": "Erreur lors de la récupération des données :"
+    },
+    "calendar": {
+      "errors": {
+        "token": "Une erreur s'est produite lors de l'autorisation Google Calendar. Veuillez réessayer.",
+        "userNotFound": "Utilisateur non trouvé. Veuillez vous reconnecter.",
+        "sessionExpired": "Session expirée. Veuillez réessayer.",
+        "unexpected": "Une erreur inattendue s'est produite. Veuillez réessayer plus tard."
+      },
+      "success": "Autorisation Google Calendar réussie ! Vos révisions seront maintenant synchronisées avec votre calendrier."
+    }
+  },
+  "advancedConfig": {
+    "title": "Configuration avancée",
+    "form": {
+      "name": {
+        "label": "Nom de la révision"
+      },
+      "retention": {
+        "label": "Quel niveau de mémoire minimum souhaitez-vous maintenir ?",
+        "tooltip": "Le facteur K détermine la vitesse de progression de la courbe de mémorisation."
+      },
+      "difficulty": {
+        "label": "À quel point le contenu est-il difficile à mémoriser pour vous ?",
+        "tooltip": "Le niveau de difficulté influence à la fois C2 (facteur d'ajustement de la courbe) et C1 (délai avant la première révision).",
+        "options": {
+          "minimal": "minimale",
+          "low": "faible",
+          "moderate": "modérée",
+          "high": "élevée",
+          "intensive": "intensive"
+        }
+      },
+      "calendar": {
+        "label": "Synchroniser avec Google Calendar"
+      }
+    },
+    "buttons": {
+      "add": "Ajouter",
+      "adding": "Ajout en cours..."
+    },
+    "messages": {
+      "success": "Courbe de mémoire avancée ajoutée avec succès !",
+      "calendarNeeded": "Courbe de mémoire ajoutée avec succès, mais l'autorisation Google Calendar est requise.",
+      "calendarError": {
+        "auth": "Échec de l'initialisation de l'autorisation Google Calendar. Veuillez réessayer plus tard.",
+        "general": "Une erreur s'est produite lors de l'autorisation Google Calendar. Veuillez réessayer plus tard."
+      },
+      "errors": {
+        "login": "Veuillez vous connecter d'abord.",
+        "name": "Veuillez fournir un nom de révision.",
+        "validation": "Erreur de validation :",
+        "googleConnect": "Erreur de connexion à Google.",
+        "invalidResponse": "Le serveur a renvoyé une réponse invalide. Veuillez réessayer.",
+        "general": "Échec de l'ajout de la courbe de mémoire avancée"
+      }
+    }
+  },
+  "simpleConfig": {
+    "title": "Configuration basique",
+    "form": {
+      "name": {
+        "label": "Nom de la révision :",
+        "placeholder": "Entrez le nom de la révision"
+      },
+      "difficulty": {
+        "label": "Difficulté :",
+        "options": {
+          "easy": "Facile",
+          "hard": "Difficile"
+        }
+      }
+    },
+    "buttons": {
+      "add": "Ajouter",
+      "adding": "Ajout en cours..."
+    },
+    "messages": {
+      "success": "Courbe de mémoire ajoutée avec succès !",
+      "errors": {
+        "login": "Veuillez vous connecter d'abord.",
+        "general": "Une erreur s'est produite. Veuillez réessayer."
+      }
+    }
+  },
+  "premiumHandler": {
+    "modal": {
+      "defaultMessage": "La configuration avancée est disponible uniquement pour les utilisateurs premium.",
+      "buttons": {
+        "upgrade": "S'abonner à Memory Curve Premium",
+        "processing": "Traitement en cours...",
+        "cancel": "Annuler"
+      }
+    },
+    "messages": {
+      "errors": {
+        "login": "Veuillez vous connecter."
+      }
+    }
+  },
+  "curve": {
+    "loading": "Chargement des données...",
+    "error": "Erreur : {{message}}",
+    "navigation": {
+      "backToMenu": "← Retour au menu"
+    },
+    "graph": {
+      "range": "Plage : {{from}} → {{to}}",
+      "timer": {
+        "calculating": "Calcul du prochain temps de révision...",
+        "shouldRevise": "Il est temps de réviser !",
+        "nextRevision": "Prochaine révision dans {{days}} jours, {{hours}} heures, {{minutes}} minutes"
+      },
+      "scroll": {
+        "help": {
+          "expansion": "Faites défiler horizontalement le graphique pour étendre la plage visible",
+          "window": "Faites défiler horizontalement le graphique pour naviguer dans la fenêtre glissante"
+        }
+      },
+      "tooltip": {
+        "time": "Temps : {{time}}",
+        "retention": "Rétention : {{value}}%"
+      },
+      "legend": {
+        "future": "Révision future {{number}}",
+        "revision": "Révision {{number}}"
+      }
+    },
+    "config": {
+      "title": "Configuration",
+      "timePoint": {
+        "title": "Ajouter un temps de révision",
+        "instant": {
+          "button": "Ajouter une révision instantanée",
+          "processing": "Traitement en cours..."
+        },
+        "planned": {
+          "divider": "Ou ajouter une révision passée ou future :",
+          "button": "Ajouter"
+        }
+      },
+      "notifications": {
+        "title": "Notifications",
+        "status": {
+          "enabled": "Activées",
+          "disabled": "Désactivées"
+        }
+      },
+      "scroll": {
+        "title": "Type de défilement",
+        "options": {
+          "expansion": "Expansion",
+          "window": "Fenêtre glissante"
+        }
+      },
+      "delete": {
+        "title": "Options de suppression",
+        "lastRevision": {
+          "button": "Supprimer la dernière révision",
+          "confirm": "Êtes-vous sûr de vouloir supprimer la dernière révision ?"
+        },
+        "curve": {
+          "button": "Supprimer la courbe",
+          "confirm": "Êtes-vous sûr de vouloir supprimer la courbe \"{{name}}\" ?"
+        }
+      }
+    },
+    "messages": {
+      "errors": {
+        "login": "Veuillez vous connecter.",
+        "missingRevision": "Veuillez sélectionner une révision.",
+        "missingDate": "Veuillez sélectionner une date et une heure valides.",
+        "identifyCurve": "Impossible d'identifier la courbe.",
+        "general": "Une erreur est survenue. Veuillez réessayer.",
+        "missingParam": "Paramètre manquant : nom de la révision"
+      },
+      "success": {
+        "timePoint": "Timepoint actuel ajouté avec succès !",
+        "plannedPoint": "Timepoint planifié ajouté avec succès !",
+        "lastRevision": "Dernière révision supprimée avec succès.",
+        "curve": "Courbe supprimée avec succès."
+      },
+      "failures": {
+        "timePoint": "Échec de l'ajout du timepoint.",
+        "notifications": "Échec de la mise à jour des paramètres de notification.",
+        "lastRevision": "Échec de la suppression de la dernière révision.",
+        "curve": "Échec de la suppression de la courbe."
+      }
+    }
+  }
+} 

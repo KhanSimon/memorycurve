@@ -1,0 +1,144 @@
+.legalContainer {
+  min-height: 100vh;
+  background-color: #f8fafc;
+  padding: 2rem 1rem;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+.legalContent {
+  max-width: 800px;
+  margin: 0 auto;
+  background-color: white;
+  border-radius: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+.legalHeader {
+  background: linear-gradient(135deg, #007aff 0%, #0056b3 100%);
+  color: white;
+  padding: 2rem;
+  text-align: center;
+  position: relative;
+}
+
+.backLink {
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  padding: 0.5rem 1rem;
+  border-radius: 14px;
+  transition: background-color 0.3s;
+}
+
+.backLink:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+.legalHeader h1 {
+  margin: 0 0 0.5rem 0;
+  font-size: 2.5rem;
+  font-weight: 700;
+}
+
+.lastUpdated {
+  margin: 0;
+  opacity: 0.9;
+  font-size: 0.9rem;
+}
+
+.legalBody {
+  padding: 3rem 2rem;
+}
+
+.legalBody section {
+  margin-bottom: 2.5rem;
+}
+
+.legalBody h2 {
+  color: #333;
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid #e2e8f0;
+}
+
+.legalBody h3 {
+  color: #444;
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin: 1.5rem 0 0.75rem 0;
+}
+
+.legalBody p {
+  color: #3c4043;
+  line-height: 1.7;
+  margin-bottom: 1rem;
+}
+
+.legalBody ul {
+  color: #3c4043;
+  line-height: 1.7;
+  margin-bottom: 1rem;
+  padding-left: 1.5rem;
+}
+
+.legalBody li {
+  margin-bottom: 0.5rem;
+}
+
+.legalBody strong {
+  color: #333;
+  font-weight: 600;
+}
+
+.legalBody a {
+  color: #007aff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.legalBody a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .legalContainer {
+    padding: 1rem 0.5rem;
+  }
+
+  .legalContent {
+    border-radius: 20px;
+  }
+
+  .legalHeader {
+    padding: 1.5rem 1rem;
+  }
+
+  .legalHeader h1 {
+    font-size: 2rem;
+  }
+
+  .backLink {
+    position: static;
+    display: inline-block;
+    margin-bottom: 1rem;
+  }
+
+  .legalBody {
+    padding: 2rem 1.5rem;
+  }
+
+  .legalBody h2 {
+    font-size: 1.3rem;
+  }
+
+  .legalBody h3 {
+    font-size: 1.1rem;
+  }
+} 

@@ -1,0 +1,28 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "memory-curve"
+version = "0.1.0"
+description = "Memory Curve Application"
+requires-python = ">=3.7"
+license = {text = "MIT"}
+dependencies = [
+    "fastapi",
+    "uvicorn",
+    "sqlalchemy",
+    "pydantic",
+    "passlib[bcrypt]",
+    "numpy",
+    "google-auth-oauthlib",
+    "google-api-python-client",
+    "google-auth",
+    "apscheduler",
+    "stripe",
+    "brevo-python",
+    "python-dotenv"
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["memory-curve"] 
