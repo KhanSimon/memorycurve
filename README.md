@@ -1,6 +1,6 @@
 # Memory Curve Application
 
-A technology that allows you to visualize your forgetting curve in real time.
+Visualize your forgetting curve in real time.
 
 Available here : https://memorycurve.fr/
 
